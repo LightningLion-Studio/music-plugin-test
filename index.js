@@ -1,4 +1,4 @@
-// 免版权测试音乐插件，用于验证腕上音乐插件安装、浏览、搜索、歌单、歌词与流媒体播放功能。
+// 测试音乐插件，用于验证腕上音乐插件安装、浏览、搜索、歌单、歌词与流媒体播放功能。
 
 const AUDIO_BASE = "https://music.naily.cc/test-audio";
 
@@ -52,7 +52,7 @@ const tracks = [
 const station = {
   id: "station-test-radio",
   name: "循环测试电台",
-  description: "连续播放免版权测试曲目。",
+  description: "连续播放精选测试曲目。",
   imageUrl: `${AUDIO_BASE}/cover-3.png`,
 };
 
@@ -77,7 +77,7 @@ function playlistsNow() {
   return load("playlists", [
     {
       id: "playlist-featured",
-      name: "免版权测试精选",
+      name: "精选测试歌单",
       description: "包含全部 3 首静态托管测试曲目。",
       imageUrl: `${AUDIO_BASE}/cover-1.png`,
       mine: true,
@@ -166,7 +166,7 @@ export function home() {
       { title: t("随心电台"), stations: [station] },
       {
         title: t("探索更多"),
-        links: [{ title: t("精选发现"), subtitle: t("浏览全部免版权测试曲目"), page: "discover" }],
+        links: [{ title: t("精选发现"), subtitle: t("浏览全部测试曲目"), page: "discover" }],
       },
     ],
   };
@@ -176,7 +176,7 @@ export function browse({ page }) {
   if (page !== "discover") throw fail("unavailable", "页面不存在");
   return {
     title: t("精选发现"),
-    subtitle: t("浏览全部免版权测试曲目"),
+    subtitle: t("浏览全部测试曲目"),
     sections: [
       { title: t("音乐人"), artists: [artist] },
       { title: t("全部曲目"), tracks: publicTracks },
@@ -361,7 +361,7 @@ export function comments({ offset }) {
           {
             id: "comment-1",
             author: "测试听众",
-            text: "免版权音频播放流畅，歌词同步正常。",
+            text: "音频播放流畅，歌词同步正常。",
             time: 1767225600000,
             likes: 8,
           },
@@ -387,7 +387,7 @@ export function lyrics({ id }) {
     return {
       lrc: [
         "[00:01.00]清晨微风轻轻吹过表盘",
-        "[00:08.00]这是一首免版权测试曲目",
+        "[00:08.00]这是一首示例测试曲目",
         "[00:16.00]用于验证流媒体播放与进度拖动",
         "[00:26.00]支持封面加载、收藏与歌词滚动",
         "[00:36.00]感谢体验腕上音乐测试曲库",
@@ -398,7 +398,7 @@ export function lyrics({ id }) {
     return {
       lrc: [
         "[00:01.00]城市节奏在手腕间跳动",
-        "[00:10.00]免版权合成律动持续播放",
+        "[00:10.00]轻快合成律动持续播放",
         "[00:20.00]歌单切歌与后台保活测试中",
         "[00:32.00]每一段旋律都清晰稳定",
       ].join("\n"),
@@ -407,7 +407,7 @@ export function lyrics({ id }) {
   return {
     lrc: [
       "[00:01.00]夜色微凉 星光漫步",
-      "[00:10.00]第三首免版权测试曲目",
+      "[00:10.00]第三首示例测试曲目",
       "[00:20.00]验证电台连播与搜索播放能力",
       "[00:34.00]祝你聆听愉快",
     ].join("\n"),
