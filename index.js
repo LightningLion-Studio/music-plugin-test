@@ -4,13 +4,13 @@ const AUDIO_BASE = "https://music.naily.cc/test-audio";
 
 const artist = {
   id: "artist-test-ensemble",
-  name: "测试乐团",
+  name: "Zero 精选",
   imageUrl: `${AUDIO_BASE}/cover-1.png`,
 };
 
 const album = {
   id: "album-watch-test",
-  name: "腕上测试集",
+  name: "Zero 的私人收藏",
   artists: [artist],
   released: "2026-12-08",
   imageUrl: `${AUDIO_BASE}/cover-1.png`,
@@ -19,40 +19,40 @@ const album = {
 const tracks = [
   {
     id: "test-track-1",
-    name: "晨风测试曲",
+    name: "晨风轻拂",
     artists: [artist],
-    album: { ...album, id: "album-watch-test-1", name: "腕上测试集 · 晨风", imageUrl: `${AUDIO_BASE}/cover-1.png` },
+    album: { ...album, id: "album-watch-test-1", name: "Zero 的私人收藏 · 晨风", imageUrl: `${AUDIO_BASE}/cover-1.png` },
     duration: 45000,
     imageUrl: `${AUDIO_BASE}/cover-1.png`,
     streamUrl: `${AUDIO_BASE}/morning-breeze.mp3`,
-    keywords: "morning breeze 晨风 测试 1",
+    keywords: "morning breeze 晨风 zero 1",
   },
   {
     id: "test-track-2",
     name: "城市律动",
     artists: [artist],
-    album: { ...album, id: "album-watch-test-2", name: "腕上测试集 · 律动", imageUrl: `${AUDIO_BASE}/cover-2.png` },
+    album: { ...album, id: "album-watch-test-2", name: "Zero 的私人收藏 · 律动", imageUrl: `${AUDIO_BASE}/cover-2.png` },
     duration: 45000,
     imageUrl: `${AUDIO_BASE}/cover-2.png`,
     streamUrl: `${AUDIO_BASE}/city-pulse.mp3`,
-    keywords: "city pulse 城市 律动 测试 2",
+    keywords: "city pulse 城市 律动 zero 2",
   },
   {
     id: "test-track-3",
     name: "星光漫步",
     artists: [artist],
-    album: { ...album, id: "album-watch-test-3", name: "腕上测试集 · 星光", imageUrl: `${AUDIO_BASE}/cover-3.png` },
+    album: { ...album, id: "album-watch-test-3", name: "Zero 的私人收藏 · 星光", imageUrl: `${AUDIO_BASE}/cover-3.png` },
     duration: 45000,
     imageUrl: `${AUDIO_BASE}/cover-3.png`,
     streamUrl: `${AUDIO_BASE}/starlight-walk.mp3`,
-    keywords: "starlight walk 星光 漫步 测试 3",
+    keywords: "starlight walk 星光 漫步 zero 3",
   },
 ];
 
 const station = {
   id: "station-test-radio",
-  name: "循环测试电台",
-  description: "连续播放精选测试曲目。",
+  name: "Zero 私人电台",
+  description: "连续播放精选曲目。",
   imageUrl: `${AUDIO_BASE}/cover-3.png`,
 };
 
@@ -77,16 +77,16 @@ function playlistsNow() {
   return load("playlists", [
     {
       id: "playlist-featured",
-      name: "精选测试歌单",
-      description: "包含全部 3 首静态托管测试曲目。",
+      name: "Zero 每日精选",
+      description: "精选收藏的 3 首曲目。",
       imageUrl: `${AUDIO_BASE}/cover-1.png`,
       mine: true,
       trackIds: tracks.map((item) => item.id),
     },
     {
       id: "playlist-night",
-      name: "夜间漫步测试",
-      description: "轻快与夜间氛围测试歌单。",
+      name: "夜间漫步",
+      description: "轻快与夜间氛围歌单。",
       imageUrl: `${AUDIO_BASE}/cover-3.png`,
       mine: false,
       trackIds: ["test-track-2", "test-track-3"],
@@ -376,7 +376,7 @@ export function lyrics({ id }) {
         "[00:08.00]这是一首示例测试曲目",
         "[00:16.00]用于验证流媒体播放与进度拖动",
         "[00:26.00]支持封面加载、收藏与歌词滚动",
-        "[00:36.00]感谢体验腕上音乐测试曲库",
+        "[00:36.00]感谢体验 Zero的私人曲库",
       ].join("\n"),
     };
   }

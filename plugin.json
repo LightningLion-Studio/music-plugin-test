@@ -1,7 +1,7 @@
 {
   "id": "watch-music-test",
-  "name": "测试曲库",
-  "version": "1.0.4",
+  "name": "Zero的私人曲库",
+  "version": "1.0.5",
   "main": "index.js",
   "playback": "stream",
   "permissions": {
