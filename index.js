@@ -1,6 +1,6 @@
 // 免版权测试音乐插件，用于验证腕上音乐插件安装、浏览、搜索、歌单、歌词与流媒体播放功能。
 
-const AUDIO_BASE = "https://watch-music.naily.cc/test-audio";
+const AUDIO_BASE = "https://music.naily.cc/test-audio";
 
 const artist = {
   id: "artist-test-ensemble",

@@ -12,4 +12,4 @@ LightningLion-Studio/music-plugin-test
 
 ## 音频说明
 
-本插件使用的 3 首测试音频均来自免版权算法合成音乐（SoundHelix），托管于 `https://watch-music.naily.cc/test-audio/`。
+本插件使用的 3 首测试音频均来自免版权算法合成音乐（SoundHelix），托管于 `https://music.naily.cc/test-audio/`。

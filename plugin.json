@@ -1,12 +1,12 @@
 {
   "id": "watch-music-test",
   "name": "测试曲库",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "main": "index.js",
   "playback": "stream",
   "permissions": {
     "network": [
-      "watch-music.naily.cc"
+      "music.naily.cc"
     ]
   },
   "settings": [
