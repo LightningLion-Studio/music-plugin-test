@@ -130,20 +130,6 @@ function fail(code, message) {
 
 const t = host.t;
 
-export function signIn() {
-  const profile = { id: "test-listener", name: "测试听众" };
-  save("account", profile);
-  return profile;
-}
-
-export function signOut() {
-  host.storage.remove("account");
-}
-
-export function account() {
-  return load("account", null);
-}
-
 export function setSetting({ key, value }) {
   save(`setting:${key}`, value);
 }
