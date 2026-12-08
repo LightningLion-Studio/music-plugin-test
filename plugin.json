@@ -1,0 +1,26 @@
+{
+  "id": "watch-music-test",
+  "name": "测试曲库",
+  "version": "1.0.0",
+  "main": "index.js",
+  "playback": "stream",
+  "permissions": {
+    "network": [
+      "watch-music.naily.cc"
+    ]
+  },
+  "settings": [
+    {
+      "key": "greeting",
+      "label": "首页标题",
+      "help": "显示在插件首页顶部的标题。"
+    }
+  ],
+  "navigation": [
+    { "builtin": "home" },
+    { "title": "精选发现", "page": "discover", "icon": "star" },
+    { "builtin": "liked" },
+    { "builtin": "savedAlbums" },
+    { "builtin": "stations" }
+  ]
+}
